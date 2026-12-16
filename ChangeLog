@@ -1,4 +1,4 @@
-????-??-??:  Version 1.3.0
+2026-12-18:  Version 1.3.0
 - udfread_file_open(): reject symbolic links.
 - udfread_file_seek(): allow seeking past end (like POSIX seek).
 - udfread_get_version(): allow NULL output pointers.

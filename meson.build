@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: MIT
 
 project('libudfread', 'c',
-	  version: '1.2.0',
+	  version: '1.3.0',
 	  default_options: ['buildtype=debugoptimized',
                       'c_std=c99',
                       'default_library=both',
